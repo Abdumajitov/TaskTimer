@@ -1,0 +1,191 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+/* Root styling */
+:root {
+  --bg-color: #f9fafb;
+  --card-bg: #ffffff;
+  --primary: #2563eb;
+  --primary-hover: #2a55cb;
+  --success: #22c55e;
+  --text-color: #111827;
+  --border: #e5e7eb;
+}
+
+/* Page */
+/* App.css */
+body {
+  background-color: #f9fafb;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Navbar tepada */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+h1{
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.settings-icon {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Add Task va Task List yonma-yon */
+.content {
+  display: flex;
+  gap: 20px;
+}
+
+/* Add Task qismi */
+.add-task {
+  flex: 1;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.add-task h2 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.add-task input {
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.add-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.add-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Task List qismi */
+.task-list {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  height: 310px;
+  overflow-y: scroll;
+}
+
+.task-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 20px;
+  background: #fff;
+}
+
+.task-card h3 {
+  margin-bottom: 6px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.task-card p {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+.task-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.start-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.start-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.pause-btn {
+  background-color: #e5e7eb;
+  color: #374151;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;  
+  font-weight: 500;
+}
+
+.pause-btn:hover {
+  background-color: #d1d5db;
+}
+
+/* Timer */
+.timer {
+  flex: 2;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.timer h2 {
+  font-size: 1.6rem;
+  font-weight:500;
+  margin-bottom: 0.3rem;
+}
+
+.timer-btn-cont{
+  margin-top: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body{
+    padding: 10px;
+  }
+  .content {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+}

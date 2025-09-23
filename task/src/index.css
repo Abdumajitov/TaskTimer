@@ -107,6 +107,9 @@ h1{
 }
 
 .task-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
   border: 1px solid #e5e7eb;
   border-radius: 8px;
   padding: 20px;
@@ -177,6 +180,21 @@ h1{
 .timer-btn-cont{
   margin-top: 1rem;
 }
+
+
+.no-text {
+  display: flex;              
+  justify-content: center;     
+  align-items: center;        
+  color: #6b7280;            
+  font-size: 14px;           
+  padding: 24px;             
+  text-align: center;          
+  min-height: 100px;         
+  border-radius: 8px;         
+  background: transparent;    
+}
+
 
 /* Responsive */
 @media (max-width: 768px) {
